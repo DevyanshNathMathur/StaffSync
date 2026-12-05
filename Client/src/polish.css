@@ -1,0 +1,243 @@
+/* StaffSync — Final interface refinements */
+
+:root {
+    --bs-body-font-family: "Segoe UI", Arial, sans-serif;
+    --bs-body-color: #172633;
+}
+
+body {
+    overflow-x: hidden;
+}
+
+.public-page {
+    display: flex;
+    flex-direction: column;
+}
+
+.public-page > main {
+    flex: 1;
+}
+
+.public-header {
+    width: 100%;
+}
+
+.workspace-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.workspace-content {
+    width: 100%;
+    max-width: 1800px;
+    margin-inline: auto;
+}
+
+.site-footer {
+    flex-shrink: 0;
+    justify-content: center;
+    text-align: center;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.nav-item,
+.btn,
+.form-control,
+.form-select {
+    transition:
+        background-color 0.16s ease,
+        border-color 0.16s ease,
+        color 0.16s ease,
+        box-shadow 0.16s ease;
+}
+
+.nav-item.active {
+    box-shadow: inset 3px 0 #8ecab9;
+}
+
+.btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.55;
+}
+
+.stat-card {
+    min-width: 0;
+    box-shadow: 0 2px 6px #17263305;
+}
+
+.stat-card > strong {
+    overflow-wrap: anywhere;
+}
+
+.content-panel {
+    box-shadow: 0 2px 7px #17263304;
+}
+
+.content-panel h3,
+.content-panel p {
+    overflow-wrap: anywhere;
+}
+
+.announcement-list {
+    display: grid;
+    gap: 0;
+}
+
+.table-responsive {
+    scrollbar-width: thin;
+}
+
+.table tbody tr:hover td {
+    background: #f8fbfa;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+.status-verified {
+    background: #e3f3e9;
+    color: #247048;
+}
+
+.status-rejected {
+    background: #fae8e8;
+    color: #9c3434;
+}
+
+.status-cancelled,
+.status-draft {
+    background: #edf0f2;
+    color: #697983;
+}
+
+.status-important {
+    background: #fff1d8;
+    color: #896019;
+}
+
+.status-policy {
+    background: #e4eefc;
+    color: #285a9b;
+}
+
+input[type="file"] {
+    max-width: 100%;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+pre {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+.assignment-list {
+    max-height: 240px;
+    overflow-y: auto;
+}
+
+.sidebar-bottom {
+    flex-shrink: 0;
+}
+
+.sidebar-brand {
+    white-space: nowrap;
+}
+
+::selection {
+    background: #cce6dd;
+    color: #132e32;
+}
+
+@media (max-width: 850px) {
+    .workspace-header {
+        position: relative;
+    }
+
+    .workspace-content {
+        max-width: 100%;
+    }
+
+    .sidebar-nav {
+        overflow-y: auto;
+    }
+
+    .table-responsive {
+        max-width: 100%;
+    }
+
+    .site-footer {
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 550px) {
+    .public-nav {
+        gap: 9px;
+    }
+
+    .public-header .brand-mark {
+        width: 32px;
+        height: 32px;
+    }
+
+    .public-header .brand {
+        gap: 6px;
+        font-size: 18px;
+    }
+
+    .workspace-header {
+        flex-wrap: wrap;
+    }
+
+    .header-title {
+        min-width: 0;
+    }
+
+    .workspace-header h1 {
+        overflow-wrap: anywhere;
+    }
+
+    .toolbar > * {
+        max-width: 100%;
+    }
+
+    .hero-actions .btn {
+        width: 100%;
+    }
+
+    .overview-banner h2 {
+        font-size: 25px;
+    }
+
+    .section-heading h2 {
+        font-size: 23px;
+    }
+
+    .stats-grid {
+        gap: 10px;
+    }
+
+    .stat-card > span {
+        font-size: 12px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+}
